@@ -37,4 +37,5 @@ M.Sc. Artificial Intelligence student at **Friedrich-Alexander-Universität Erla
 
 ### Connect
 
+- **Portfolio:** [mohsinraza512.github.io](https://mohsinraza512.github.io)
 - **LinkedIn:** [linkedin.com/in/mohsinraza-ai](https://www.linkedin.com/in/mohsinraza-ai/)
