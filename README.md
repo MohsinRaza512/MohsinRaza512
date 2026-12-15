@@ -16,6 +16,7 @@ M.Sc. Artificial Intelligence student at **Friedrich-Alexander-Universität Erla
 | [**maya-content-workflow**](https://github.com/MohsinRaza512/maya-content-workflow) | TypeScript, Inngest, Zod | Multi-agent content workflow (Planner → parallel writers → judge → critic) |
 | [**HOMO-LUMO Gap Prediction (COMPAS-2D)**](https://github.com/MohsinRaza512/Digital-Alchemy-Project_HOMO-LUMO-Gap-Prediction-COMPAS2D) | Python, scikit-learn, XGBoost, RDKit | Leak-free ML pipeline on a 5,000-molecule sample from 52k COMPAS-2D molecules (Murcko scaffold split, 7 models, R² = 0.752, SD ≤ 0.02) |
 | [**Fine-Tuning SAM-Med for Heart Segmentation**](https://github.com/MohsinRaza512/Representation-Learning-Project) | Python, PyTorch | Medical foundation-model fine-tuning on 14 cardiac images (BCE+Dice loss, box-prompt Dice 0.786 → 0.825, point-prompt 0.178 → 0.487) |
+| [**Advanced Design and Programming (ADAP)**](https://github.com/MohsinRaza512/adap-names) | TypeScript, Vitest | FAU coursework (grade 1.7): class hierarchies, design by contract, immutable value objects, built on the course template |
 
 ---
 
