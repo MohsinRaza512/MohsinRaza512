@@ -3,7 +3,7 @@
 M.Sc. Artificial Intelligence student at **Friedrich-Alexander-Universität Erlangen-Nürnberg (FAU)** and Gold Medalist in **MS Computer Science** (CGPA 3.80/4.0, German equiv. 1.2), based in **Nuremberg, Germany**. Open to full-time roles across Germany in ML Engineering, AI Engineering, Data Science, Data Analysis, Python Development, IoT Engineering, and IT/Data Center operations.
 
 - **Current Research:** Master's Thesis *(in progress, NDA-based)* — Python protocol engineering & ML anomaly detection for industrial IoT/LPWAN systems.
-- **Industry Experience:** Ex-Working Student (Data Analyst, Database Modernization & IT QA) at **Ingersoll Rand (Gardner Denver Deutschland GmbH)**; previously 5+ years as **Assistant Education Officer (ICT & Data Analytics)**.
+- **Industry Experience:** Ex-Working Student in Quality Assurance at **Ingersoll Rand (Gardner Denver Deutschland GmbH)**; previously 5+ years as **Assistant Education Officer (ICT & Data Analytics)**.
 - **Languages:** English (C1 / IELTS 7.0) · German (A2, learning B1) · Urdu (Native)
 
 ---
@@ -14,8 +14,8 @@ M.Sc. Artificial Intelligence student at **Friedrich-Alexander-Universität Erla
 | :--- | :--- | :--- |
 | [**marx-swarm-agent**](https://github.com/MohsinRaza512/marx-swarm-agent) | Python, LLM Agents | Autonomous AI agent for the marx.finance API + onboarding canary & offline test suite |
 | [**maya-content-workflow**](https://github.com/MohsinRaza512/maya-content-workflow) | TypeScript, Inngest, Zod | Multi-agent content workflow (Planner → parallel writers → judge → critic) |
-| [**HOMO-LUMO Gap Prediction (COMPAS-2D)**](https://github.com/MohsinRaza512/Digital-Alchemy-Project_HOMO-LUMO-Gap-Prediction-COMPAS2D) | Python, scikit-learn, XGBoost, RDKit | Leak-free ML pipeline across 52k molecules (Murcko scaffold split, 7 models, R² = 0.752, SD ≤ 0.02) |
-| [**Fine-Tuning SAM-Med for Heart Segmentation**](https://github.com/MohsinRaza512/Representation-Learning-Project) | Python, PyTorch | Medical foundation-model fine-tuning on small cardiac dataset (BCE+Dice loss, Dice 0.75–0.80, HD95 analysis) |
+| [**HOMO-LUMO Gap Prediction (COMPAS-2D)**](https://github.com/MohsinRaza512/Digital-Alchemy-Project_HOMO-LUMO-Gap-Prediction-COMPAS2D) | Python, scikit-learn, XGBoost, RDKit | Leak-free ML pipeline on a 5,000-molecule sample from 52k COMPAS-2D molecules (Murcko scaffold split, 7 models, R² = 0.752, SD ≤ 0.02) |
+| [**Fine-Tuning SAM-Med for Heart Segmentation**](https://github.com/MohsinRaza512/Representation-Learning-Project) | Python, PyTorch | Medical foundation-model fine-tuning on 14 cardiac images (BCE+Dice loss, box-prompt Dice 0.786 → 0.825, point-prompt 0.178 → 0.487) |
 
 ---
 
